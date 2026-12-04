@@ -1,0 +1,7 @@
+# Local project archives and editor-generated files
+*.rar
+/Project Backups/
+/Mach-loadcell/History/
+/Mach-loadcell/Project Logs for Mach-loadcell/
+/Mach-loadcell/__Previews/
+*.pdsprj.*.workspace
